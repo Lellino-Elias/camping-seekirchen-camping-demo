@@ -17,7 +17,6 @@ const seekirchen: CampsiteConfig = {
   see: "Wallersee",
   regionLong: "Salzburger Seenland · Salzburg · Österreich",
 
-  theme: "editorial",
   heroVariant: "center",
 
   claim: "Strandbad und Stellplatz am selben Ufer",
