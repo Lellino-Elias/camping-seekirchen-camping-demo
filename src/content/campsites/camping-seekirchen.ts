@@ -52,7 +52,6 @@ const seekirchen: CampsiteConfig = {
   usps: [
     "Direkt am Wallersee",
     "Strandbad inklusive",
-    "100% WLAN am Platz",
     "Beheizte Sanitäranlagen",
     "24-Stunden-Kiosk",
     "Hunde willkommen",
@@ -62,7 +61,7 @@ const seekirchen: CampsiteConfig = {
     heading: "Was macht den Tag am Wallersee aus?",
     headingEmphasis: "am Wallersee",
     intro:
-      "Ein Platz mitten im Salzburger Seenland: kurze Wege ins Strandbad, 100 % WLAN am ganzen Platz, beheizte Sanitäranlagen und ein 24-Stunden-Kiosk mit über 160 Produkten.",
+      "Ein Platz mitten im Salzburger Seenland: kurze Wege ins Strandbad, beheizte Sanitäranlagen und ein 24-Stunden-Kiosk mit über 160 Produkten.",
   },
 
   awards: [],
@@ -76,11 +75,11 @@ const seekirchen: CampsiteConfig = {
   camping: {
     heading: "Stellplätze direkt am Wasser",
     intro:
-      "Großzügige Stellplätze mit Strom, Wasseranschluss und WLAN, dazu beheizte Sanitärgebäude und ein 24-Stunden-Kiosk — vom Platz sind es nur Schritte ins Strandbad.",
+      "Großzügige Stellplätze mit Strom und Wasseranschluss, dazu beheizte Sanitärgebäude und ein 24-Stunden-Kiosk — vom Platz sind es nur Schritte ins Strandbad.",
     features: [
       {
         title: "Großzügige Stellplätze am See",
-        text: "Ebene Plätze mit Strom, Wasseranschluss und WLAN am gesamten Areal — vom Stellplatz führt der Weg direkt ins Strandbad und an den See.",
+        text: "Ebene Plätze mit Strom und Wasseranschluss — vom Stellplatz führt der Weg direkt ins Strandbad und an den See.",
         image: { src: `${IMG}/hero-ca66477299.webp`, alt: "Luftaufnahme der Stellplätze am Wallersee" },
       },
       {
@@ -117,7 +116,7 @@ const seekirchen: CampsiteConfig = {
     intro: "Wähle Zeitraum und Personen — wir melden uns persönlich mit deiner Verfügbarkeit am Strandbad.",
     pricesArePlaceholder: false,
     priceNote:
-      "Gesamt für 2 Erwachsene inkl. Stellplatz · zzgl. Strom € 4,50/Tag und Hund € 3 · Kinder 8–13 J. € 8, 4–7 J. € 6, bis 3 J. gratis — Tagespreise lt. Website.",
+      "Gesamt für 2 Erwachsene inkl. Stellplatz · zzgl. Strom € 4,50/Tag, WLAN € 1/Tag (lt. AGB) und Hund € 3 · Kinder 8–13 J. € 8, 4–7 J. € 6, bis 3 J. gratis — Tagespreise lt. Website.",
     highlight: { title: "Strandbad inklusive", text: "Wasserrutsche, Beachvolleyball und Spielplatz liegen gleich neben dem Platz." },
     categories: [
       { id: "stellplatz", label: "Stellplatz", perNight: 36, perExtraGuest: 12 },
