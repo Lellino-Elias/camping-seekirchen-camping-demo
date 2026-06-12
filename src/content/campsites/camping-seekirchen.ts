@@ -125,7 +125,7 @@ const seekirchen: CampsiteConfig = {
   },
 
   kontakt: {
-    coords: { lat: 47.902638, lng: 13.142509 },
+    coords: { lat: 47.902854, lng: 13.142095 },
     tel: "+43 6212 4088",
     telHref: "tel:+4362124088",
     mail: "info@camping-seekirchen.at",
