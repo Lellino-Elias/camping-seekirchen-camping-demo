@@ -84,7 +84,7 @@ const seekirchen: CampsiteConfig = {
       },
       {
         title: "Zwei Sanitärgebäude",
-        text: "In beiden Sanitärgebäuden findest du Waschmaschine und Trockner; im unteren Haus steht zusätzlich eine Entsorgungsstation für Chemie-WC und Wohnmobil bereit.",
+        text: "Beide Gebäude haben Waschmaschine und Trockner; im unteren Haus gibt es zusätzlich eine Entsorgungsstation für Wohnmobile.",
         image: { src: `${IMG}/amenity-8dfd9952c6.webp`, alt: "Waschbereich im Sanitärgebäude des Campingplatzes Seekirchen" },
       },
     ],
